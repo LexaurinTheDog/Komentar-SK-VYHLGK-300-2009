@@ -1,4 +1,4 @@
-# Kapitola komentára 02 — Druhá časť — Štátne mapové dielo, geografické názvoslovie a vybrané geodetické a kartografické činnosti (§ 12 – § 30)
+# Kapitola komentára 02 — Tretia až piata časť — Štátne mapové dielo, geografické názvoslovie a vybrané geodetické a kartografické činnosti (§ 12 – § 30)
 
 #### TRETIA ČASŤ — ŠTÁTNE MAPOVÉ DIELO
 

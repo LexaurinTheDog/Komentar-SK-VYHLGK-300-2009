@@ -1,4 +1,4 @@
-# Kapitola komentára 01 — Prvá časť — Predmet úpravy, záväzné geodetické referenčné systémy, geodetické základy a informačný systém (§ 1 – § 11)
+# Kapitola komentára 01 — Úvodné ustanovenie, prvá a druhá časť — Predmet úpravy, záväzné geodetické referenčné systémy, geodetické základy a informačný systém (§ 1 – § 11)
 
 ### § 1 — Predmet úpravy
 

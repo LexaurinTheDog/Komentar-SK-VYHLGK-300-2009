@@ -1,4 +1,4 @@
-# Kapitola komentára 03 — Tretia časť — Kartografické činnosti, osobitná odborná spôsobilosť, overovanie výsledkov, preukaz geodeta, záverečné ustanovenia a prílohy (§ 36 – Príloha č. 3)
+# Kapitola komentára 03 — Šiesta až deviata časť a prílohy — Kartografické činnosti, osobitná odborná spôsobilosť, overovanie výsledkov, preukaz geodeta, záverečné ustanovenia a prílohy (§ 36 – Príloha č. 3)
 
 #### ŠIESTA ČASŤ — VYKONÁVANIE KARTOGRAFICKÝCH ČINNOSTÍ
 

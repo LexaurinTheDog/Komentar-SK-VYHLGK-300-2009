@@ -15,9 +15,9 @@ Vyhlášku vydal Úrad geodézie, kartografie a katastra Slovenskej republiky po
 
 Pozri [INDEX.md](INDEX.md) – prehľad kapitol. Systematika vyhlášky a členenie komentára sú opísané v [00-uvod.md](00-uvod.md).
 
-1. Prvá časť — Predmet úpravy, záväzné geodetické referenčné systémy, geodetické základy a informačný systém (§ 1 – § 11)
-2. Druhá časť — Štátne mapové dielo, geografické názvoslovie a vybrané geodetické a kartografické činnosti (§ 12 – § 30)
-3. Tretia časť — Kartografické činnosti, osobitná odborná spôsobilosť, overovanie výsledkov, preukaz geodeta, záverečné ustanovenia a prílohy (§ 36 – Príloha č. 3)
+1. Úvodné ustanovenie, prvá a druhá časť — Predmet úpravy, záväzné geodetické referenčné systémy, geodetické základy a informačný systém (§ 1 – § 11)
+2. Tretia až piata časť — Štátne mapové dielo, geografické názvoslovie a vybrané geodetické a kartografické činnosti (§ 12 – § 30)
+3. Šiesta až deviata časť a prílohy — Kartografické činnosti, osobitná odborná spôsobilosť, overovanie výsledkov, preukaz geodeta, záverečné ustanovenia a prílohy (§ 36 – Príloha č. 3)
 
 Vyhláška sa člení na deväť častí a prílohy; kapitoly komentára ich združujú do troch vecne súvislých celkov.
 

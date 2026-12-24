@@ -53,8 +53,8 @@ Pri výklade je užitočné sledovať **reťazec od systému k výsledku**: záv
 
 Komentár je rozdelený do troch kapitol:
 
-1. **Prvá časť — Predmet úpravy, záväzné geodetické referenčné systémy, geodetické základy a informačný systém (§ 1 – § 11)** – prvá a druhá časť vyhlášky.
-2. **Druhá časť — Štátne mapové dielo, geografické názvoslovie a vybrané geodetické a kartografické činnosti (§ 12 – § 30)** – tretia až piata časť vyhlášky.
-3. **Tretia časť — Kartografické činnosti, osobitná odborná spôsobilosť, overovanie výsledkov, preukaz geodeta, záverečné ustanovenia a prílohy (§ 36 – Príloha č. 3)** – šiesta až deviata časť vyhlášky a prílohy; každá príloha je komentovaná jedným blokom (štruktúra, funkcia, väzba na paragrafy).
+1. **Úvodné ustanovenie, prvá a druhá časť — Predmet úpravy, záväzné geodetické referenčné systémy, geodetické základy a informačný systém (§ 1 – § 11)** – prvá a druhá časť vyhlášky.
+2. **Tretia až piata časť — Štátne mapové dielo, geografické názvoslovie a vybrané geodetické a kartografické činnosti (§ 12 – § 30)** – tretia až piata časť vyhlášky.
+3. **Šiesta až deviata časť a prílohy — Kartografické činnosti, osobitná odborná spôsobilosť, overovanie výsledkov, preukaz geodeta, záverečné ustanovenia a prílohy (§ 36 – Príloha č. 3)** – šiesta až deviata časť vyhlášky a prílohy; každá príloha je komentovaná jedným blokom (štruktúra, funkcia, väzba na paragrafy).
 
 Ku každej jednotke sa uvádza doslovné znenie a výklad. Prílohy č. 1 a 3, ktoré Slov-Lex pripája len ako samostatné súbory, sú v znení zastúpené len nadpisom; komentár vysvetľuje ich funkciu podľa paragrafového znenia. Judikatúra nie je súčasťou tejto verzie komentára.
