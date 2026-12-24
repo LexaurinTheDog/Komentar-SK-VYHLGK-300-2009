@@ -64,7 +64,9 @@ Ustanovenie § 38 upravuje kvalifikačnú skúšku na získanie osvedčenia o os
 
 > Kvalifikačnú skúšku podľa § 38 ods. 1 možno opakovať. Žiadosť o opakovanie skúšky možno podať najskôr po šiestich mesiacoch odo dňa neúspešného vykonania skúšky.
 
-Ustanovenie § 39 umožňuje opakovať kvalifikačnú skúšku podľa § 38 ods. 1. Vyhláška neobmedzuje počet opakovaní, ustanovuje však čakaciu dobu: žiadosť o opakovanie možno podať najskôr po šiestich mesiacoch odo dňa neúspešného vykonania skúšky. Lehota má zabezpečiť, aby uchádzač mal čas na doplnenie vedomostí. Žiadosť podaná pred uplynutím šiestich mesiacov je predčasná.
+Ustanovenie § 39 umožňuje opakovať kvalifikačnú skúšku podľa § 38 ods. 1. Vyhláška neobmedzuje počet opakovaní, ustanovuje však čakaciu dobu: žiadosť o opakovanie možno podať najskôr po šiestich mesiacoch odo dňa neúspešného vykonania skúšky. Lehota má zabezpečiť, aby uchádzač mal čas na doplnenie vedomostí. Žiadosť podaná pred uplynutím šiestich mesiacov je predčasná. Lehota sa počíta od dňa neúspešného vykonania skúšky, nie od doručenia jej výsledku, a vzťahuje sa na každé ďalšie neúspešné vykonanie. Opakovaná skúška sa koná pred skúšobnou komisiou úradu za rovnakých podmienok ako prvá skúška (§ 38).
+
+Príklad: Uchádzač, ktorý neuspel na skúške 10. marca, môže žiadosť o jej opakovanie podať najskôr 10. septembra toho istého roka.
 
 #### ÔSMA ČASŤ — AUTORIZAČNÉ A ÚRADNÉ OVERENIE VÝSLEDKOV VYBRANÝCH GEODETICKÝCH A KARTOGRAFICKÝCH ČINNOSTÍ
 
