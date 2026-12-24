@@ -1,0 +1,6 @@
+# INDEX — Komentár k vyhláške Úradu geodézie, kartografie a katastra Slovenskej republiky č. 300/2009 Z. z., ktorou sa vykonáva zákon Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii v znení neskorších predpisov
+
+- [00-uvod.md](00-uvod.md) — Úvod, metóda, základné údaje
+- [01-prva-cast-referencne-systemy-geodeticke-zaklady-informacny-system.md](01-prva-cast-referencne-systemy-geodeticke-zaklady-informacny-system.md) — Kapitola komentára 01: Prvá časť — Predmet úpravy, záväzné geodetické referenčné systémy, geodetické základy a informačný systém (§ 1 – § 11)
+- [02-druha-cast-mapove-dielo-nazvoslovie-geodeticke-cinnosti.md](02-druha-cast-mapove-dielo-nazvoslovie-geodeticke-cinnosti.md) — Kapitola komentára 02: Druhá časť — Štátne mapové dielo, geografické názvoslovie a vybrané geodetické a kartografické činnosti (§ 12 – § 30)
+- [03-tretia-cast-overovanie-preukaz-geodeta-zaverecne-ustanovenia-prilohy.md](03-tretia-cast-overovanie-preukaz-geodeta-zaverecne-ustanovenia-prilohy.md) — Kapitola komentára 03: Tretia časť — Kartografické činnosti, osobitná odborná spôsobilosť, overovanie výsledkov, preukaz geodeta, záverečné ustanovenia a prílohy (§ 36 – Príloha č. 3)
